@@ -6,16 +6,26 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
-CLEAN_CSV = ROOT / "data" / "processed" / "juvenile_cases_clean.csv"
+CLEAN_CSV = ROOT / "data" / "processed" / "juvenile_cases_2018_2024.csv"
 
 COLUMNS = ["year", "state", "cases", "child_population_lakh"]
 NUMERIC_COLUMNS = ["year", "cases", "child_population_lakh"]
 
 # Published NCRB national totals
-NATIONAL_TOTALS = {2022: 30555, 2023: 31365, 2024: 34878}
+NATIONAL_TOTALS = {
+    2018: 31591,
+    2019: 32269,
+    2020: 29768,
+    2021: 31170,
+    2022: 30555,
+    2023: 31365,
+    2024: 34878,
+}
 
-# 28 states + 8 UTs. Valid from 2020 onwards; earlier years differ.
-EXPECTED_STATES = 36
+# Ladakh is reported separately from 2020 onwards.
+EXPECTED_STATES = {
+    year: 35 if year < 2020 else 36 for year in NATIONAL_TOTALS
+}
 
 
 def find_problems(df: pd.DataFrame) -> list[str]:
@@ -53,10 +63,10 @@ def find_problems(df: pd.DataFrame) -> list[str]:
         rows = df[df["year"] == year]
 
         state_count = rows["state"].nunique()
-        if state_count != EXPECTED_STATES:
+        if state_count != EXPECTED_STATES[year]:
             problems.append(
                 f"{year}: found {state_count} states/UTs, "
-                f"expected {EXPECTED_STATES}"
+                f"expected {EXPECTED_STATES[year]}"
             )
 
         total = rows["cases"].sum()
