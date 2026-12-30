@@ -2,3 +2,7 @@ streamlit
 pandas
 pytest
 jupyter
+sqlalchemy
+psycopg[binary]
+python-dotenv
+pytest
