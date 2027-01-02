@@ -13,6 +13,7 @@ from src.analysis.stats import (
 BIHAR = "Bihar"
 NEIGHBOURS = ["Uttar Pradesh", "Jharkhand", "West Bengal"]
 SOURCE_LABEL = "Source: NCRB Crime in India; project processed file"
+BIHAR_START_YEAR = 2018
 
 
 def _check_columns(df: pd.DataFrame) -> None:
@@ -22,9 +23,15 @@ def _check_columns(df: pd.DataFrame) -> None:
         raise ValueError(f"Missing columns: {missing}")
 
 
+def _analysis_data(df: pd.DataFrame) -> pd.DataFrame:
+    """Keep the Bihar study on its existing 2018-2024 period."""
+    _check_columns(df)
+    return df[df["year"] >= BIHAR_START_YEAR].copy()
+
+
 def calculate_bihar_series(df: pd.DataFrame) -> pd.DataFrame:
     """Return Bihar's annual cases, rates and yearly changes."""
-    _check_columns(df)
+    df = _analysis_data(df)
     bihar = df[df["state"] == BIHAR].sort_values("year").copy()
     bihar = bihar.rename(columns={"cases": "cases"})
     bihar["rate_per_lakh"] = (
@@ -48,6 +55,7 @@ def compare_with_bihar_history(
     recent_year: int = 2024,
 ) -> dict:
     """Summarise 2024 against Bihar's 2018 to the prior year."""
+    df = _analysis_data(df)
     series = calculate_bihar_series(df)
     recent = series[series["year"] == recent_year]
     if recent.empty:
@@ -71,7 +79,7 @@ def compare_with_bihar_history(
 
 def calculate_ranks(df: pd.DataFrame, year: int) -> pd.DataFrame:
     """Return Bihar's rank by cases and rate for one year."""
-    _check_columns(df)
+    df = _analysis_data(df)
     rows = df[df["year"] == year].copy()
     if rows.empty:
         raise ValueError(f"No rows for {year}")
@@ -93,7 +101,7 @@ def calculate_neighbour_changes(
     current_year: int = 2024,
 ) -> pd.DataFrame:
     """Return 2023 to 2024 changes for Bihar's neighbours."""
-    _check_columns(df)
+    df = _analysis_data(df)
     pair = df[
         df["state"].isin([BIHAR] + NEIGHBOURS)
         & df["year"].isin([previous_year, current_year])
@@ -113,6 +121,7 @@ def calculate_national_context(
     current_year: int = 2024,
 ) -> dict:
     """Return national change with and without Bihar."""
+    df = _analysis_data(df)
     totals = df[df["year"].isin([previous_year, current_year])]
     totals = totals.groupby("year", as_index=False)["cases"].sum()
     previous = int(totals.loc[

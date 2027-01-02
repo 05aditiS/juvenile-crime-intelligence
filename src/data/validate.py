@@ -6,13 +6,18 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
-CLEAN_CSV = ROOT / "data" / "processed" / "juvenile_cases_2018_2024.csv"
+CLEAN_CSV = ROOT / "data" / "processed" / "juvenile_cases_2013_2024.csv"
 
 COLUMNS = ["year", "state", "cases", "child_population_lakh"]
 NUMERIC_COLUMNS = ["year", "cases", "child_population_lakh"]
 
 # Published NCRB national totals
 NATIONAL_TOTALS = {
+    2013: 35861,
+    2014: 38455,
+    2015: 33433,
+    2016: 35849,
+    2017: 33606,
     2018: 31591,
     2019: 32269,
     2020: 29768,
@@ -24,7 +29,13 @@ NATIONAL_TOTALS = {
 
 # Ladakh is reported separately from 2020 onwards.
 EXPECTED_STATES = {
-    year: 35 if year < 2020 else 36 for year in NATIONAL_TOTALS
+    year: (
+        34 if year == 2013
+        else 35 if year < 2018
+        else 35 if year < 2020
+        else 36
+    )
+    for year in NATIONAL_TOTALS
 }
 
 

@@ -1,0 +1,425 @@
+year,state,cases,child_population_lakh
+2013,Andaman and Nicobar Islands,8,1.1
+2013,Andhra Pradesh,2260,264.9
+2013,Arunachal Pradesh,118,5.9
+2013,Assam,624,120.8
+2013,Bihar,2104,475.0
+2013,Chandigarh,82,3.2
+2013,Chhattisgarh,2193,97.5
+2013,Dadra and Nagar Haveli and Daman and Diu,23,1.9
+2013,Delhi,1638,55.4
+2013,Goa,67,3.8
+2013,Gujarat,2132,209.2
+2013,Haryana,1198,91.2
+2013,Himachal Pradesh,171,21.5
+2013,Jammu and Kashmir,105,49.9
+2013,Jharkhand,355,138.4
+2013,Karnataka,445,193.5
+2013,Kerala,773,94.1
+2013,Lakshadweep,0,0.2
+2013,Madhya Pradesh,6703,287.6
+2013,Maharashtra,6035,361.1
+2013,Manipur,4,10.3
+2013,Meghalaya,146,13.8
+2013,Mizoram,85,4.2
+2013,Nagaland,8,8.2
+2013,Odisha,916,144.1
+2013,Puducherry,57,3.6
+2013,Punjab,344,87.4
+2013,Rajasthan,2217,281.4
+2013,Sikkim,39,2.1
+2013,Tamil Nadu,2735,206.6
+2013,Tripura,63,12.3
+2013,Uttar Pradesh,1189,853.3
+2013,Uttarakhand,231,38.0
+2013,West Bengal,793,300.0
+2014,Andaman and Nicobar Islands,14,1.1
+2014,Andhra Pradesh,883,151.1
+2014,Arunachal Pradesh,81,5.9
+2014,Assam,487,120.8
+2014,Bihar,4371,475.0
+2014,Chandigarh,116,3.2
+2014,Chhattisgarh,1691,97.5
+2014,Dadra and Nagar Haveli and Daman and Diu,8,1.9
+2014,Delhi,1969,55.4
+2014,Goa,64,3.8
+2014,Gujarat,4380,209.2
+2014,Haryana,1041,91.2
+2014,Himachal Pradesh,272,21.5
+2014,Jammu and Kashmir,102,49.9
+2014,Jharkhand,150,138.4
+2014,Karnataka,412,193.5
+2014,Kerala,1203,94.1
+2014,Lakshadweep,1,0.2
+2014,Madhya Pradesh,6512,287.6
+2014,Maharashtra,5407,361.1
+2014,Manipur,23,10.3
+2014,Meghalaya,125,13.8
+2014,Mizoram,44,4.2
+2014,Nagaland,10,8.2
+2014,Odisha,838,144.1
+2014,Puducherry,16,3.6
+2014,Punjab,277,87.4
+2014,Rajasthan,2309,281.4
+2014,Sikkim,19,2.1
+2014,Tamil Nadu,1549,206.6
+2014,Telangana,931,113.8
+2014,Tripura,64,12.3
+2014,Uttar Pradesh,1397,853.3
+2014,Uttarakhand,123,38.0
+2014,West Bengal,1566,300.0
+2015,Andaman and Nicobar Islands,13,1.1
+2015,Andhra Pradesh,1015,151.1
+2015,Arunachal Pradesh,66,5.9
+2015,Assam,624,120.8
+2015,Bihar,1658,475.0
+2015,Chandigarh,100,3.2
+2015,Chhattisgarh,1914,97.5
+2015,Dadra and Nagar Haveli and Daman and Diu,20,1.9
+2015,Delhi,2366,55.4
+2015,Goa,28,3.8
+2015,Gujarat,1577,209.2
+2015,Haryana,1098,91.2
+2015,Himachal Pradesh,195,21.5
+2015,Jammu and Kashmir,181,49.9
+2015,Jharkhand,124,138.4
+2015,Karnataka,446,193.5
+2015,Kerala,1398,94.1
+2015,Lakshadweep,0,0.2
+2015,Madhya Pradesh,6583,287.6
+2015,Maharashtra,5693,361.1
+2015,Manipur,17,10.3
+2015,Meghalaya,111,13.8
+2015,Mizoram,41,4.2
+2015,Nagaland,17,8.2
+2015,Odisha,934,144.1
+2015,Puducherry,61,3.6
+2015,Punjab,111,87.4
+2015,Rajasthan,2203,281.4
+2015,Sikkim,41,2.1
+2015,Tamil Nadu,1814,206.6
+2015,Telangana,1252,113.8
+2015,Tripura,37,12.3
+2015,Uttar Pradesh,1006,853.3
+2015,Uttarakhand,127,38.0
+2015,West Bengal,562,300.0
+2016,Andaman and Nicobar Islands,12,1.1
+2016,Andhra Pradesh,809,151.1
+2016,Arunachal Pradesh,57,5.9
+2016,Assam,436,120.8
+2016,Bihar,2335,475.0
+2016,Chandigarh,96,3.2
+2016,Chhattisgarh,1953,97.5
+2016,Dadra and Nagar Haveli and Daman and Diu,7,1.9
+2016,Delhi,2499,55.4
+2016,Goa,21,3.8
+2016,Gujarat,1681,209.2
+2016,Haryana,1186,91.2
+2016,Himachal Pradesh,204,21.5
+2016,Jammu and Kashmir,198,49.9
+2016,Jharkhand,140,138.4
+2016,Karnataka,453,193.5
+2016,Kerala,628,94.1
+2016,Lakshadweep,0,0.2
+2016,Madhya Pradesh,7369,287.6
+2016,Maharashtra,6606,361.1
+2016,Manipur,10,10.3
+2016,Meghalaya,84,13.8
+2016,Mizoram,53,4.2
+2016,Nagaland,18,8.2
+2016,Odisha,994,144.1
+2016,Puducherry,72,3.6
+2016,Punjab,117,87.4
+2016,Rajasthan,2273,281.4
+2016,Sikkim,27,2.1
+2016,Tamil Nadu,2217,206.6
+2016,Telangana,998,113.8
+2016,Tripura,25,12.3
+2016,Uttar Pradesh,1438,853.3
+2016,Uttarakhand,124,38.0
+2016,West Bengal,709,300.0
+2017,Andaman and Nicobar Islands,16,1.1
+2017,Andhra Pradesh,1122,151.1
+2017,Arunachal Pradesh,48,5.9
+2017,Assam,192,120.8
+2017,Bihar,1142,475.0
+2017,Chandigarh,159,3.2
+2017,Chhattisgarh,1952,97.5
+2017,Dadra and Nagar Haveli and Daman and Diu,21,1.9
+2017,Delhi,2965,55.4
+2017,Goa,24,3.8
+2017,Gujarat,2013,209.2
+2017,Haryana,1030,91.2
+2017,Himachal Pradesh,184,21.5
+2017,Jammu and Kashmir,187,49.9
+2017,Jharkhand,75,138.4
+2017,Karnataka,499,193.5
+2017,Kerala,481,94.1
+2017,Lakshadweep,0,0.2
+2017,Madhya Pradesh,6491,287.6
+2017,Maharashtra,6026,361.1
+2017,Manipur,12,10.3
+2017,Meghalaya,93,13.8
+2017,Mizoram,21,4.2
+2017,Nagaland,12,8.2
+2017,Odisha,1111,144.1
+2017,Puducherry,104,3.6
+2017,Punjab,215,87.4
+2017,Rajasthan,2048,281.4
+2017,Sikkim,24,2.1
+2017,Tamil Nadu,2376,206.6
+2017,Telangana,1365,113.8
+2017,Tripura,37,12.3
+2017,Uttar Pradesh,825,853.3
+2017,Uttarakhand,159,38.0
+2017,West Bengal,577,300.0
+2018,Andaman and Nicobar Islands,25,1.1
+2018,Andhra Pradesh,966,151.1
+2018,Arunachal Pradesh,31,5.9
+2018,Assam,150,120.8
+2018,Bihar,671,475.0
+2018,Chandigarh,137,3.2
+2018,Chhattisgarh,1911,97.5
+2018,Dadra and Nagar Haveli and Daman and Diu,15,1.9
+2018,Delhi,2727,55.4
+2018,Goa,20,3.8
+2018,Gujarat,2040,209.2
+2018,Haryana,1178,91.2
+2018,Himachal Pradesh,232,21.5
+2018,Jammu and Kashmir,285,49.9
+2018,Jharkhand,79,138.4
+2018,Karnataka,528,193.5
+2018,Kerala,475,94.1
+2018,Lakshadweep,0,0.2
+2018,Madhya Pradesh,5232,287.6
+2018,Maharashtra,5880,361.1
+2018,Manipur,10,10.3
+2018,Meghalaya,71,13.8
+2018,Mizoram,31,4.2
+2018,Nagaland,10,8.2
+2018,Odisha,1078,144.1
+2018,Puducherry,10,3.6
+2018,Punjab,236,87.4
+2018,Rajasthan,2068,281.4
+2018,Sikkim,9,2.1
+2018,Tamil Nadu,2304,206.6
+2018,Telangana,1408,113.8
+2018,Tripura,44,12.3
+2018,Uttar Pradesh,1048,853.3
+2018,Uttarakhand,179,38.0
+2018,West Bengal,503,300.0
+2019,Andaman and Nicobar Islands,19,1.1
+2019,Andhra Pradesh,820,151.1
+2019,Arunachal Pradesh,24,5.9
+2019,Assam,129,120.8
+2019,Bihar,1560,475.0
+2019,Chandigarh,117,3.2
+2019,Chhattisgarh,1647,97.5
+2019,Dadra and Nagar Haveli and Daman and Diu,28,1.9
+2019,Delhi,2783,55.4
+2019,Goa,27,3.8
+2019,Gujarat,2025,209.2
+2019,Haryana,1319,91.2
+2019,Himachal Pradesh,181,21.5
+2019,Jammu and Kashmir,299,49.9
+2019,Jharkhand,76,138.4
+2019,Karnataka,453,193.5
+2019,Kerala,451,94.1
+2019,Lakshadweep,0,0.2
+2019,Madhya Pradesh,5522,287.6
+2019,Maharashtra,5189,361.1
+2019,Manipur,2,10.3
+2019,Meghalaya,75,13.8
+2019,Mizoram,23,4.2
+2019,Nagaland,6,8.2
+2019,Odisha,1162,144.1
+2019,Puducherry,1,3.6
+2019,Punjab,246,87.4
+2019,Rajasthan,2397,281.4
+2019,Sikkim,4,2.1
+2019,Tamil Nadu,2686,206.6
+2019,Telangana,1352,113.8
+2019,Tripura,39,12.3
+2019,Uttar Pradesh,976,853.3
+2019,Uttarakhand,94,38.0
+2019,West Bengal,537,300.0
+2020,Andaman and Nicobar Islands,20,1.1
+2020,Andhra Pradesh,759,151.1
+2020,Arunachal Pradesh,15,5.9
+2020,Assam,247,120.8
+2020,Bihar,827,475.0
+2020,Chandigarh,50,3.2
+2020,Chhattisgarh,2090,97.5
+2020,Dadra and Nagar Haveli and Daman and Diu,24,1.9
+2020,Delhi,2455,55.4
+2020,Goa,25,3.8
+2020,Gujarat,1812,209.2
+2020,Haryana,1042,91.2
+2020,Himachal Pradesh,202,21.5
+2020,Jammu and Kashmir,171,49.1
+2020,Jharkhand,59,138.4
+2020,Karnataka,438,193.5
+2020,Kerala,331,94.1
+2020,Ladakh,0,0.8
+2020,Lakshadweep,2,0.2
+2020,Madhya Pradesh,4819,287.6
+2020,Maharashtra,4079,361.1
+2020,Manipur,20,10.3
+2020,Meghalaya,59,13.8
+2020,Mizoram,21,4.2
+2020,Nagaland,3,8.2
+2020,Odisha,1095,144.1
+2020,Puducherry,58,3.6
+2020,Punjab,267,87.4
+2020,Rajasthan,2386,281.4
+2020,Sikkim,12,2.1
+2020,Tamil Nadu,3394,206.6
+2020,Telangana,1013,113.8
+2020,Tripura,28,12.3
+2020,Uttar Pradesh,1282,853.3
+2020,Uttarakhand,77,38.0
+2020,West Bengal,586,300.0
+2021,Andaman and Nicobar Islands,11,1.1
+2021,Andhra Pradesh,934,151.1
+2021,Arunachal Pradesh,8,5.9
+2021,Assam,206,120.8
+2021,Bihar,732,475.0
+2021,Chandigarh,54,3.2
+2021,Chhattisgarh,2004,97.5
+2021,Dadra and Nagar Haveli and Daman and Diu,18,1.9
+2021,Delhi,2643,55.4
+2021,Goa,9,3.8
+2021,Gujarat,1804,209.2
+2021,Haryana,1172,91.2
+2021,Himachal Pradesh,187,21.5
+2021,Jammu and Kashmir,323,49.1
+2021,Jharkhand,51,138.4
+2021,Karnataka,527,193.5
+2021,Kerala,328,94.1
+2021,Ladakh,0,0.8
+2021,Lakshadweep,0,0.2
+2021,Madhya Pradesh,5684,287.6
+2021,Maharashtra,4554,361.1
+2021,Manipur,11,10.3
+2021,Meghalaya,60,13.8
+2021,Mizoram,33,4.2
+2021,Nagaland,7,8.2
+2021,Odisha,1334,144.1
+2021,Puducherry,80,3.6
+2021,Punjab,311,87.4
+2021,Rajasthan,2757,281.4
+2021,Sikkim,7,2.1
+2021,Tamil Nadu,2212,206.6
+2021,Telangana,1152,113.8
+2021,Tripura,16,12.3
+2021,Uttar Pradesh,1330,853.3
+2021,Uttarakhand,60,38.0
+2021,West Bengal,551,300.0
+2022,Andaman and Nicobar Islands,24,1.1
+2022,Andhra Pradesh,912,151.1
+2022,Arunachal Pradesh,15,5.9
+2022,Assam,246,120.8
+2022,Bihar,1052,475.0
+2022,Chandigarh,80,3.2
+2022,Chhattisgarh,2356,97.5
+2022,Dadra and Nagar Haveli and Daman and Diu,44,1.9
+2022,Delhi,2340,55.4
+2022,Goa,25,3.8
+2022,Gujarat,1558,209.2
+2022,Haryana,1164,91.2
+2022,Himachal Pradesh,163,21.5
+2022,Jammu and Kashmir,361,49.1
+2022,Jharkhand,123,138.4
+2022,Karnataka,558,193.5
+2022,Kerala,443,94.1
+2022,Ladakh,0,0.8
+2022,Lakshadweep,0,0.2
+2022,Madhya Pradesh,3795,287.6
+2022,Maharashtra,4406,361.1
+2022,Manipur,9,10.3
+2022,Meghalaya,68,13.8
+2022,Mizoram,48,4.2
+2022,Nagaland,5,8.2
+2022,Odisha,1163,144.1
+2022,Puducherry,106,3.6
+2022,Punjab,452,87.4
+2022,Rajasthan,3063,281.4
+2022,Sikkim,7,2.1
+2022,Tamil Nadu,2607,206.6
+2022,Telangana,1096,113.8
+2022,Tripura,33,12.3
+2022,Uttar Pradesh,1505,853.3
+2022,Uttarakhand,151,38.0
+2022,West Bengal,577,300.0
+2023,Andaman and Nicobar Islands,21,1.1
+2023,Andhra Pradesh,662,151.1
+2023,Arunachal Pradesh,17,5.9
+2023,Assam,140,120.8
+2023,Bihar,1818,475.0
+2023,Chandigarh,119,3.2
+2023,Chhattisgarh,1718,97.5
+2023,Dadra and Nagar Haveli and Daman and Diu,39,1.9
+2023,Delhi,2278,55.4
+2023,Goa,22,3.8
+2023,Gujarat,1709,209.2
+2023,Haryana,1574,91.2
+2023,Himachal Pradesh,174,21.5
+2023,Jammu and Kashmir,358,49.1
+2023,Jharkhand,184,138.4
+2023,Karnataka,883,193.5
+2023,Kerala,521,94.1
+2023,Ladakh,0,0.8
+2023,Lakshadweep,0,0.2
+2023,Madhya Pradesh,3619,287.6
+2023,Maharashtra,3970,361.1
+2023,Manipur,12,10.3
+2023,Meghalaya,80,13.8
+2023,Mizoram,16,4.2
+2023,Nagaland,10,8.2
+2023,Odisha,1507,144.1
+2023,Puducherry,98,3.6
+2023,Punjab,509,87.4
+2023,Rajasthan,2596,281.4
+2023,Sikkim,13,2.1
+2023,Tamil Nadu,2999,206.6
+2023,Telangana,1151,113.8
+2023,Tripura,28,12.3
+2023,Uttar Pradesh,1575,853.3
+2023,Uttarakhand,157,38.0
+2023,West Bengal,788,300.0
+2024,Andaman and Nicobar Islands,25,1.1
+2024,Andhra Pradesh,726,151.1
+2024,Arunachal Pradesh,6,5.9
+2024,Assam,206,120.8
+2024,Bihar,5037,475.0
+2024,Chandigarh,88,3.2
+2024,Chhattisgarh,2180,97.5
+2024,Dadra and Nagar Haveli and Daman and Diu,23,1.9
+2024,Delhi,2306,55.4
+2024,Goa,15,3.8
+2024,Gujarat,1274,209.2
+2024,Haryana,1550,91.2
+2024,Himachal Pradesh,137,21.5
+2024,Jammu and Kashmir,275,49.1
+2024,Jharkhand,122,138.4
+2024,Karnataka,1115,193.5
+2024,Kerala,718,94.1
+2024,Ladakh,0,0.8
+2024,Lakshadweep,0,0.2
+2024,Madhya Pradesh,3474,287.6
+2024,Maharashtra,3779,361.1
+2024,Manipur,3,10.3
+2024,Meghalaya,58,13.8
+2024,Mizoram,37,4.2
+2024,Nagaland,0,8.2
+2024,Odisha,1611,144.1
+2024,Puducherry,80,3.6
+2024,Punjab,672,87.4
+2024,Rajasthan,2827,281.4
+2024,Sikkim,17,2.1
+2024,Tamil Nadu,2946,206.6
+2024,Telangana,1569,113.8
+2024,Tripura,36,12.3
+2024,Uttar Pradesh,1175,853.3
+2024,Uttarakhand,131,38.0
+2024,West Bengal,660,300.0
