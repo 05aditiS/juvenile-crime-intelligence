@@ -6,7 +6,7 @@ This project studies official data on cases registered against juveniles in Indi
 
 It began as my Class 12 project using pandas, NumPy and Matplotlib. I am now rebuilding it during my BTech as a reproducible data science and AI project.
 
-> **Status:** the 2018-2024 dataset, automated checks and PostgreSQL database are working. Statistical analysis is next. The dashboard, forecasting and query agent are planned.
+> **Status:** the 2018-2024 dataset, automated checks, PostgreSQL database, state contributions and unusual-change screen are working. The dashboard, forecasting and query agent are planned.
 
 ## Contents
 
@@ -64,6 +64,12 @@ In 2024, Bihar had the most cases, but Delhi had the highest rate.
 | Bihar | 5,037 | 10.6 |
 
 This table shows selected states, not a ranking. Rates in small territories can move sharply with only a few cases.
+
+**2023-2024 state contributions**
+
+The national total increased by 3,513 cases. Bihar contributed 3,219 cases, or about 91.6% of the net increase; excluding Bihar, the national change was about 1.0%. Percentage-point contributions are the primary measure; shares can be negative or exceed 100% when states move in opposite directions.
+
+The unusual-change screen is retrospective: with only seven years, it is not a significance test and its flags are worth investigating, not proof of an increase or a crime. The 2020 and 2021 rows carry a COVID-19 caution.
 
 ## Research questions
 
@@ -180,6 +186,8 @@ juvenile-crime-intelligence/
 │       ├── combine.py      # Joins 2018-2021 with 2022-2024
 │       ├── validate.py     # Checks data quality and totals
 │       └── load.py         # Loads data into PostgreSQL
+│   ├── analysis/
+│   │   └── stats.py    # State contributions and unusual-change screen
 ├── tests/                  # Automated tests
 ├── app.py                  # Application entry point
 ├── requirements.txt        # Python dependencies
@@ -256,6 +264,16 @@ ORDER BY rate_per_lakh DESC
 LIMIT 5;
 ```
 
+**7. Run the Phase 3 state analysis**
+
+```bash
+python -m src.analysis.stats
+```
+
+This prints a readable summary and saves
+`data/processed/state_contributions.csv` and
+`data/processed/unusual_changes.csv`. It does not require PostgreSQL.
+
 ## Testing
 
 ```bash
@@ -276,8 +294,8 @@ The tests cover cleaning, combining years, missing columns and values, duplicate
 - [ ] Add data for 2013-2017
 
 **Phase 3: Analysis (next)**
-- [ ] Measure state contributions to national change
-- [ ] Flag unusual state-level changes
+- [x] Measure state contributions to national change
+- [x] Flag unusual state-level changes
 - [ ] Write a Bihar 2024 case study
 - [ ] Study policy and socio-economic factors
 - [ ] Add forecasting with uncertainty ranges
