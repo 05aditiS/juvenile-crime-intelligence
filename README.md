@@ -6,7 +6,7 @@ This project studies official data on cases registered against juveniles in Indi
 
 It began as my Class 12 project using pandas, NumPy and Matplotlib. I am now rebuilding it during my BTech as a reproducible data science and AI project.
 
-> **Status:** the 2018-2024 dataset, automated checks, PostgreSQL database, state contributions and unusual-change screen are working. The Bihar 2024 case study is available as a draft because official NCRB verification is pending. The dashboard, forecasting and query agent are planned.
+> **Status:** the 2013-2024 dataset, automated checks, PostgreSQL database, state contributions and unusual-change screen are working. The Bihar 2024 case study is available as a draft because official NCRB verification is pending. The dashboard, forecasting and query agent are planned.
 
 ## Contents
 
@@ -83,9 +83,11 @@ Question 3 needs data from before 2018 to study the 2015 Act.
 
 ## Dataset
 
-**Coverage:** states and union territories, 2018-2024 (250 state-year rows)
+**Coverage:** states and union territories, 2013-2024 (424 state-year rows)
 
-**Main file:** `data/processed/juvenile_cases_2018_2024.csv`
+**Main file:** `data/processed/juvenile_cases_2013_2024.csv`
+
+The existing `data/processed/juvenile_cases_2018_2024.csv` remains unchanged.
 
 | Column | Type | Meaning |
 |---|---|---|
@@ -102,9 +104,11 @@ case rate = cases / child_population_lakh
 
 **Other data files**
 
+- `data/raw/ncrb_2013_2017.csv`: official 2013-2017 IPC+SLL cases reported against juveniles
 - `data/raw/ncrb_2018_2021_wide.csv`: NCRB figures for 2018-2021
 - `data/raw/ncrb_5a1.csv` and `data/raw/juvenile_cases.csv`: source data for later years
 - `data/processed/juvenile_cases_clean.csv`: cleaned 2022-2024 data
+- `data/processed/juvenile_cases_2013_2024.csv`: combined 2013-2024 analysis-ready data
 
 **Boundary rules**
 
@@ -112,6 +116,8 @@ case rate = cases / child_population_lakh
 - 2020 onwards have 36, with Ladakh reported separately.
 - Ladakh has no rows for 2018-2019. It is not recorded as zero.
 - Dadra and Nagar Haveli and Daman and Diu are combined in every year.
+- 2013-2017 use Jammu and Kashmir including Ladakh.
+- Telangana was formed in June 2014. It has no 2013 row; Andhra Pradesh covers the undivided state in 2013.
 
 **Check:** state totals add up to the published national total for every year.
 
@@ -184,6 +190,7 @@ juvenile-crime-intelligence/
 │       ├── clean.py        # Cleans source data
 │       ├── reshape.py      # Reshapes source tables
 │       ├── combine.py      # Joins 2018-2021 with 2022-2024
+│       │                   # and builds the 2013-2024 dataset
 │       ├── validate.py     # Checks data quality and totals
 │       └── load.py         # Loads data into PostgreSQL
 │   ├── analysis/
@@ -194,6 +201,7 @@ juvenile-crime-intelligence/
 ├── requirements.txt        # Python dependencies
 ├── docs/
 │   ├── bihar_2024_case_study.md
+│   ├── data_sources.md
 │   └── figures/
 └── README.md
 ```
@@ -303,9 +311,9 @@ The tests cover cleaning, combining years, missing columns and values, duplicate
 
 **Phase 2: Data foundation**
 - [x] Collect state-level data for 2018-2024
+- [x] Add official 2013-2017 IPC+SLL cases against juveniles
 - [x] Add validation and automated tests
 - [x] Build the PostgreSQL database and loader
-- [ ] Add data for 2013-2017
 
 **Phase 3: Analysis (next)**
 - [x] Measure state contributions to national change
@@ -332,6 +340,8 @@ The tests cover cleaning, combining years, missing columns and values, duplicate
 - **Population is fixed.** The 2011 child population is used for every year, so rate changes reflect only changes in cases.
 - **Laws changed.** The BNS replaced the IPC in July 2024, which affects comparisons by offence type.
 - **Boundaries changed.** Jammu and Kashmir includes Ladakh in 2018-2019.
+- **2013-2017 boundaries differ.** Telangana is absent from 2013, Jammu and Kashmir includes Ladakh, and Dadra and Nagar Haveli is combined with Daman and Diu.
+- **The 2014 national total is disputed in a separate Parliament reply.** This project retains the PIB Annexure-I published total of 38,455 until the source discrepancy can be checked directly.
 - **COVID-19 affects comparisons.** Figures for 2020 and 2021 need extra care.
 - **Zeros need care.** A zero means no cases were reported, not that no offences took place.
 - **Association is not causation.** State-level patterns do not explain individual behaviour.
@@ -400,6 +410,9 @@ Read this whole README before helping with the project.
 ## Sources
 
 - National Crime Records Bureau (NCRB), *Crime in India*, state-wise juvenile tables
+- [PIB release 1595255: cases against juveniles in 2013-2017](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1595255)
+- [Parliament 2014-2016 cross-check PDF](https://eparlib.nic.in/bitstream/123456789/806256/1/AU430.pdf) (could not be opened from this environment)
+- [Parliament 2014 total discrepancy PDF](https://eparlib.nic.in/bitstream/123456789/705989/1/56564.pdf) (could not be opened from this environment)
 - [NCRB Table 5A.1, 2018-2020](https://www.ncrb.mha.gov.in/uploads/2022/July/11/custom/crime-in-india/table-5A.1-2020.pdf)
 - [PIB government reply, 2019-2021](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1911738&reg=48&lang=2)
 - [ThePrint/PTI: juvenile crime in 2024](https://theprint.in/india/over-11-pc-increase-in-crimes-by-juveniles-bihar-sees-177-pc-jump-ncrb/2924148/)

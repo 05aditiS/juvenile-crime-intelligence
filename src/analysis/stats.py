@@ -12,6 +12,7 @@ ABSOLUTE_CHANGE_THRESHOLD = CHANGE_THRESHOLD
 JK_STATE = "Jammu and Kashmir"
 JK_LADAKH_STATE = "Jammu and Kashmir + Ladakh"
 LADAKH_STATE = "Ladakh"
+ANALYSIS_START_YEAR = 2018
 
 
 def _check_columns(df: pd.DataFrame) -> None:
@@ -24,47 +25,53 @@ def _check_columns(df: pd.DataFrame) -> None:
 def _combine_jk_ladakh(df: pd.DataFrame) -> pd.DataFrame:
     """Create a boundary-consistent J&K plus Ladakh series."""
     result = df.copy()
-    jk = result["state"] == JK_STATE
-    ladakh = result["state"] == LADAKH_STATE
+    combined_rows = []
+    for year in sorted(
+        result.loc[
+            result["state"].isin([JK_STATE, LADAKH_STATE]),
+            "year",
+        ].unique()
+    ):
+        if year < 2020:
+            continue
+        parts = result[
+            (result["year"] == year)
+            & result["state"].isin([JK_STATE, LADAKH_STATE])
+        ]
+        if parts.empty:
+            continue
+        combined_rows.append({
+            "year": year,
+            "state": JK_LADAKH_STATE,
+            "cases": int(parts["cases"].sum()),
+            "child_population_lakh": float(
+                parts["child_population_lakh"].sum()
+            ),
+        })
 
-    for year in sorted(result.loc[jk, "year"].unique()):
-        if year >= 2020:
-            jk_row = result.loc[jk & (result["year"] == year)]
-            ladakh_row = result.loc[ladakh & (result["year"] == year)]
-            if jk_row.empty:
-                continue
-            combined_cases = int(jk_row["cases"].sum())
-            if not ladakh_row.empty:
-                combined_cases += int(ladakh_row["cases"].sum())
-            combined_population = float(jk_row["child_population_lakh"].sum())
-            if not ladakh_row.empty:
-                combined_population += float(
-                    ladakh_row["child_population_lakh"].sum()
-                )
-            combined_row = pd.DataFrame(
-                [{
-                    "year": year,
-                    "state": JK_LADAKH_STATE,
-                    "cases": combined_cases,
-                    "child_population_lakh": combined_population,
-                }]
-            )
-            result = pd.concat(
-                [result, combined_row],
-                ignore_index=True,
-            )
-
-    result = result.loc[
-        ~((result["state"] == JK_STATE) & (result["year"] >= 2020))
-        & ~(result["state"] == LADAKH_STATE)
+    result = result[
+        ~(
+            (result["state"] == JK_STATE)
+            & (result["year"] >= 2020)
+        )
+        & (result["state"] != LADAKH_STATE)
     ].copy()
-    result.loc[result["state"] == JK_STATE, "state"] = JK_LADAKH_STATE
+    result.loc[
+        result["state"] == JK_STATE,
+        "state",
+    ] = JK_LADAKH_STATE
+    if combined_rows:
+        result = pd.concat(
+            [result, pd.DataFrame(combined_rows)],
+            ignore_index=True,
+        )
     return result.sort_values(["state", "year"], ignore_index=True)
 
 
 def calculate_state_contributions(df: pd.DataFrame) -> pd.DataFrame:
     """Return state changes and national contribution by consecutive year pair."""
     _check_columns(df)
+    df = df[df["year"] >= ANALYSIS_START_YEAR].copy()
     rows = []
     for previous_year, current_year in zip(
         sorted(df["year"].unique())[:-1],
@@ -185,6 +192,7 @@ def national_change_excluding_state(
 ) -> float:
     """Return national percent change when one state is excluded."""
     _check_columns(df)
+    df = df[df["year"] >= ANALYSIS_START_YEAR].copy()
     years = sorted(df["year"].unique())
     if previous_year is None or current_year is None:
         if len(years) < 2:
@@ -215,6 +223,7 @@ calculate_national_change_excluding_state = (
 def calculate_unusual_changes(df: pd.DataFrame) -> pd.DataFrame:
     """Score each state-year against its other years using median and MAD."""
     _check_columns(df)
+    df = df[df["year"] >= ANALYSIS_START_YEAR].copy()
     boundary_series = _combine_jk_ladakh(df)
     rows = []
 
