@@ -1,6 +1,7 @@
 streamlit
 pandas
 pytest
+matplotlib
 jupyter
 sqlalchemy
 psycopg[binary]

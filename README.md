@@ -6,7 +6,7 @@ This project studies official data on cases registered against juveniles in Indi
 
 It began as my Class 12 project using pandas, NumPy and Matplotlib. I am now rebuilding it during my BTech as a reproducible data science and AI project.
 
-> **Status:** the 2018-2024 dataset, automated checks, PostgreSQL database, state contributions and unusual-change screen are working. The dashboard, forecasting and query agent are planned.
+> **Status:** the 2018-2024 dataset, automated checks, PostgreSQL database, state contributions and unusual-change screen are working. The Bihar 2024 case study is available as a draft because official NCRB verification is pending. The dashboard, forecasting and query agent are planned.
 
 ## Contents
 
@@ -187,10 +187,14 @@ juvenile-crime-intelligence/
 │       ├── validate.py     # Checks data quality and totals
 │       └── load.py         # Loads data into PostgreSQL
 │   ├── analysis/
-│   │   └── stats.py    # State contributions and unusual-change screen
+│   │   ├── stats.py    # State contributions and unusual-change screen
+│   │   └── bihar.py    # Bihar 2024 case study
 ├── tests/                  # Automated tests
 ├── app.py                  # Application entry point
 ├── requirements.txt        # Python dependencies
+├── docs/
+│   ├── bihar_2024_case_study.md
+│   └── figures/
 └── README.md
 ```
 
@@ -274,6 +278,16 @@ This prints a readable summary and saves
 `data/processed/state_contributions.csv` and
 `data/processed/unusual_changes.csv`. It does not require PostgreSQL.
 
+**8. Run the Bihar 2024 case study**
+
+```bash
+python -m src.analysis.bihar
+```
+
+This saves `data/processed/bihar_case_study.csv` and two charts in
+`docs/figures/`. Read the [Bihar 2024 case-study report](docs/bihar_2024_case_study.md).
+Official NCRB verification is pending.
+
 ## Testing
 
 ```bash
@@ -296,7 +310,7 @@ The tests cover cleaning, combining years, missing columns and values, duplicate
 **Phase 3: Analysis (next)**
 - [x] Measure state contributions to national change
 - [x] Flag unusual state-level changes
-- [ ] Write a Bihar 2024 case study
+- [ ] Write a Bihar 2024 case study (draft; official verification pending)
 - [ ] Study policy and socio-economic factors
 - [ ] Add forecasting with uncertainty ranges
 
